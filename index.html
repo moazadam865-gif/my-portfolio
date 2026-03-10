@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moaz Adam - Portfolio</title>
+    <style>
+        /* CSS Styling */
+        :root {
+            --primary-color: #00d2ff;
+            --bg-color: #0f172a;
+            --surface-color: #1e293b;
+            --text-color: #f8fafc;
+            --text-muted: #94a3b8;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(15, 23, 42, 0.9);
+            backdrop-filter: blur(10px);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+            border-bottom: 1px solid #334155;
+        }
+
+        nav h2 {
+            color: var(--primary-color);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        nav a {
+            color: var(--text-color);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--primary-color);
+        }
+
+        /* Sections */
+        section {
+            padding: 100px 5%;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            color: var(--primary-color);
+            text-align: center;
+        }
+
+        /* Hero Section */
+        #hero {
+            text-align: center;
+            align-items: center;
+            margin-top: 50px;
+        }
+
+        /* تنسيق الصورة الشخصية */
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 20px;
+            border: 3px solid var(--primary-color);
+            box-shadow: 0 0 20px rgba(0, 210, 255, 0.3);
+        }
+
+        #hero h1 {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+        }
+
+        #hero h3 {
+            font-size: 1.5rem;
+            color: var(--text-muted);
+            margin-bottom: 2rem;
+        }
+
+        #hero p {
+            max-width: 800px;
+            font-size: 1.1rem;
+            color: var(--text-muted);
+        }
+
+        /* Grid Layouts */
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            background: var(--surface-color);
+            padding: 2rem;
+            border-radius: 10px;
+            border: 1px solid #334155;
+            transition: transform 0.3s;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary-color);
+        }
+
+        .card h3 {
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        /* تنسيق صور المشاريع */
+        .project-img {
+            width: 100%;
+            border-radius: 8px;
+            margin-top: 15px;
+            border: 1px solid #334155;
+            flex-grow: 1;
+            object-fit: cover;
+        }
+
+        /* Skills */
+        .skill-tag {
+            display: inline-block;
+            background: #334155;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            margin: 0.2rem;
+            font-size: 0.9rem;
+        }
+
+        /* Contact */
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .contact-links a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-size: 1.2rem;
+            border: 1px solid var(--primary-color);
+            padding: 0.8rem 2rem;
+            border-radius: 5px;
+            transition: all 0.3s;
+        }
+
+        .contact-links a:hover {
+            background: var(--primary-color);
+            color: var(--bg-color);
+        }
+
+        /* Animations */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <h2>MA.</h2>
+        <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects & Experience</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="hero" class="fade-in">
+        <img src="D:\FREELANCER\Untitled-18.jpg" alt="Moaz Adam, Database Engineer and Data Scientist, professional headshot portrait" class="profile-img">
+        
+        <h1>MOAZ ADAM</h1>
+        <h3>Database Engineer & Data Scientist</h3>
+        <p>DATA PROFESSIONAL DEDICATED TO ARCHITECTING ROBUST DATABASE SYSTEMS AND ENGINEERING INTELLIGENT, DATA-DRIVEN SOLUTIONS THAT FUEL BUSINESS GROWTH.</p>
+    </section>
+
+    <section id="about" class="fade-in">
+        <h2 class="section-title">About Me</h2>
+        <div class="card">
+            <p>"Results-driven Database Engineer & Data Scientist with a strong foundation in designing scalable, secure database architectures and building high-impact predictive models. Expert in managing the full data lifecycle from SQL optimization and robust ETL pipeline development to advanced data mining and machine learning.</p>
+            <br>
+            <p>Beyond core data engineering, I bring specialized expertise in Spatial Data Analysis (GIS) and Network Security, ensuring that data solutions are not only insightful but also architecturally sound and protected. Proven track record in transforming fragmented, complex datasets into streamlined, actionable business intelligence. Passionate about leveraging Python, SQL, and C++ to bridge the gap between back-end infrastructure and front-end strategic decision-making."</p>
+            <br>
+            <h3>Education</h3>
+            <ul>
+                <li>Beni-Suef University – Faculty of Computers and Artificial Intelligence</li>
+                <li>Degree: Bachelor of Science in Computers and Information (2023-2027)</li>
+                <li>Major: Information System</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="skills" class="fade-in">
+        <h2 class="section-title">Skills</h2>
+        <div class="grid-container">
+            <div class="card">
+                <h3>Programming & Libraries</h3>
+                <span class="skill-tag">Python (OOP & Data Structures)</span>
+                <span class="skill-tag">C++</span>
+                <span class="skill-tag">Pandas</span>
+                <span class="skill-tag">NumPy</span>
+                <span class="skill-tag">Scikit-learn</span>
+            </div>
+            <div class="card">
+                <h3>Databases & Engineering</h3>
+                <span class="skill-tag">SQL (PostgreSQL, MySQL)</span>
+                <span class="skill-tag">MongoDB</span>
+                <span class="skill-tag">Database Design & Schema</span>
+                <span class="skill-tag">ETL Pipelines</span>
+            </div>
+            <div class="card">
+                <h3>Data Science & Specialized Tools</h3>
+                <span class="skill-tag">Machine Learning & Data Mining</span>
+                <span class="skill-tag">QGIS (Spatial Data Analysis)</span>
+                <span class="skill-tag">Power BI & Excel</span>
+            </div>
+            <div class="card">
+                <h3>Infrastructure & Other</h3>
+                <span class="skill-tag">Network Security (NTI Certified)</span>
+                <span class="skill-tag">Git & GitHub</span>
+                <span class="skill-tag">Adobe Premiere Pro</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="fade-in">
+        <h2 class="section-title">Work Experience & Projects</h2>
+        <div class="grid-container">
+            
+            <div class="card">
+                <h3>GlobalSuperstore Data Mining Project</h3>
+                <p>Developed predictive models using Python to analyze sales trends and customer behavior. Applied data cleaning and preprocessing techniques on large-scale datasets to extract business insights.</p>
+                <img src="D:\FREELANCER\Untitled-17.jpg"alt="Retail Performance Dashboard" class="project-img">
+            </div>
+
+            <div class="card">
+                <h3>Airbnb Spatial Analysis Project (Amsterdam)</h3>
+                <p>Created spatial visualizations and heatmaps using QGIS to analyze housing distribution. Managed and queried spatial data using PostgreSQL to identify high-demand zones.</p>
+                <img src="D:\FREELANCER\download.jpg" alt="QGIS Spatial Analysis Map" class="project-img">
+            </div>
+
+            <div class="card">
+                <h3>Network Security & Infrastructure (NTI)</h3>
+                <p>Implemented network security protocols to protect data integrity and system architecture. Gained hands-on experience in securing database environments and low-current systems.</p>
+                <img src="D:\FREELANCER\ntsfree copy.jpg"alt="Network Topology Diagram" class="project-img">
+            </div>
+
+            <div class="card">
+                <h3>Airport Management System Database</h3>
+                <p>Designed and implemented a relational database schema to manage flights, passengers, and crew schedules. Optimized SQL queries to handle real-time data retrieval.</p>
+                <img src="C:\Users\Moaz Adam\Pictures\Screenshots\Screenshot 2026-03-04 135351.png" alt="Airport ERD Diagram" class="project-img">
+            </div>
+
+            <div class="card">
+                <h3>Animation Studio Production Tracker</h3>
+                <p>Developed a specialized database to track animation projects, scenes, and artist assignments. Implemented automated workflows to monitor project deadlines.</p>
+                <img src="C:\Users\Moaz Adam\Pictures\Screenshots\Screenshot 2026-03-10 221157.png" alt="Animation Studio ERD" class="project-img">
+            </div>
+
+        </div>
+    </section>
+
+    <section id="services" class="fade-in">
+        <h2 class="section-title">Offered Services</h2>
+        <div class="grid-container">
+            <div class="card">
+                <h3>Data Science & Visualization</h3>
+                <ul>
+                    <li>Analyze datasets and create visual reports using Excel and Power BI.</li>
+                    <li>Build and implement Machine Learning models to extract insights.</li>
+                    <li>Prepare and clean data using Python and Pandas.</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Database Design & Management</h3>
+                <ul>
+                    <li>Design and implement scalable database schemas (ERD).</li>
+                    <li>Write and optimize complex SQL queries and indexing strategies.</li>
+                    <li>Apply normalization techniques (1NF to 3NF).</li>
+                    <li>Develop automated procedures and triggers to streamline data entry.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="fade-in">
+        <h2 class="section-title">Contact Details</h2>
+        <div class="card" style="text-align: center;">
+            <p>Ready to build intelligent, data-driven solutions?</p>
+            <div class="contact-links">
+                <a href="https://wa.me/201552763560" target="_blank">WhatsApp</a>
+                <a href="mailto:moazadam865@gmail.com">Email</a>
+                <a href="https://www.linkedin.com/in/moaz-adam-aa1b47327" target="_blank">LinkedIn</a>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Intersection Observer for scroll animations (fade-in effect)
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(section => {
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
